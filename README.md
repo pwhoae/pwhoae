@@ -13,6 +13,7 @@
 
 # 🚀 pwhoae
 <p align="center">
+有使用chatgpt,gemini ai 工具經驗
 
 創造型工程:Game × AI × Technical Art
 | 工作類型 | 你對它的投入 | 推測喜歡程度 |
